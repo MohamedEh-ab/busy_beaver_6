@@ -4,6 +4,7 @@ message: "If you use this software or its verification benchmarks in your resear
 type: software
 version: 1.0.0
 date-released: "2026-12-02"
+doi: 10.5281/zenodo.24733776
 license: MIT
 repository-code: "https://github.com/MohamedEh-ab/busy_beaver_6"
 authors:

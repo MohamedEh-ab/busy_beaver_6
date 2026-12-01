@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "BB(6) Symbolic & Algebraic Verification Pipeline"
+message: "If you use this software or its verification benchmarks in your research, please cite it using the metadata below."
+type: software
+version: 1.0.0
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/MohamedEh-ab/busy_beaver_6"
+authors:
+  - family-names: "Ehab Bishla"
+    given-names: "Mohamed"
+abstract: >-
+  A hybrid C++20 and Python/Z3 formal verification pipeline for 6-state, 2-symbol
+  Busy Beaver (BB(6)) Turing machines, combining algebraic run-length encoded
+  (RLE) affine macro-step folding, Tree Normal Form (TNF) search, and
+  Poincaré-section inductive rule synthesis with SMT verification.
+keywords:
+  - busy-beaver
+  - turing-machines
+  - formal-verification
+  - z3-solver
+  - cegis
+  - symbolic-execution
+  - cpp20
